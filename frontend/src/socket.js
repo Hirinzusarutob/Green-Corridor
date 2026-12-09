@@ -1,4 +1,3 @@
-
 import { io } from "socket.io-client";
 
 const socket = io("https://green-corridor-1.onrender.com", {
