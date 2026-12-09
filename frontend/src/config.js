@@ -1,3 +1,4 @@
-const API = "https://green-corridor.onrender.com";
+
+const API = "https://green-corridor-1.onrender.com";
 
 export default API;
