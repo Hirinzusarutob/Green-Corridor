@@ -1,8 +1,7 @@
 backend/.env
-".env" 
-".env" 
-node_modules
 .env
-dist
-build
-.vite
+node_modules/
+dist/
+build/
+.vite/
+frontend/dist/
